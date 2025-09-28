@@ -1,0 +1,26 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.db-journal
+.venv/
+venv/
+backend/.env
+backend/.venv/
+backend/venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Docker artifacts
+**/__pycache__/
